@@ -12,9 +12,11 @@ Welcome to the ML-Winter-Bootcamp wiki!
 
 ### Task Instructions: 
 * 1. Remove all empty tuples from a list. Perform this task using both reverse() function and filter() function.
-  2. Find the Transpose of a matrix using Nested List Comprehension(https://www.geeksforgeeks.org/nested-list-comprehensions-in-python/) and Numpy.
-  NOTE: Use the following instructions for Numpy. [Installation procedure](https://phoenixnap.com/kb/install-numpy), [Using NumPy in Python examples] 
-  (https://www.geeksforgeeks.org/numpy-in-python-set-1-introduction/)
+  2. Find the Transpose of a matrix using [Nested List Comprehensions](https://www.geeksforgeeks.org/nested-list-comprehensions-in-python/) and Numpy.
+  NOTE: Use the following instructions for Numpy. [Installation Procedure](https://phoenixnap.com/kb/install-numpy), [Using Numpy examples](https://www.geeksforgeeks.org/numpy-in-python-set-1-introduction/) 
+  
+**Additional resources for numpy can be found in [Week 1 Additional Resources](https://github.com/GirlScript-Manipal/ML-Winter-Bootcamp/wiki/Week-1---Additional-Reading-and-Resources)**
+**Do refer the additional resources for week 1 as well in order to get ready and set the foundation for learning all the ML Algorithms starting from Week 2**
 
 * Once you have gotten the successful code, create a directory specifically for this task and make folders for each week call it Week 1, Week 2 etc. and add your .py files there.
 
