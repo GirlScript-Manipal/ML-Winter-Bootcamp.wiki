@@ -1,5 +1,5 @@
 Welcome to the ML-Winter-Bootcamp wiki!
-# Week 1:
+# Task 1: Learning Python
 
 
 * This week will be dedicated to learning Python basics.
@@ -16,6 +16,8 @@ Welcome to the ML-Winter-Bootcamp wiki!
   (https://www.geeksforgeeks.org/numpy-in-python-set-1-introduction/)
 
 * Once you have gotten the successful code, create a directory specifically for this task and make folders for each week call it Week 1, Week 2 etc. and add your .py files there.
+
+# Task 2: Understanding Git
 
 * Open Git Bash in your project folder and run the following commands to make a folder for each week<br/>
 Example:
@@ -37,6 +39,8 @@ cd week1
 `git pull origin main`
 
 * Make Sure to switch back to your own branch after viewing the solutions
+
+# Task 3: Push your code
 
 * After your task is done you need to push it to GitHub
 * Make sure you are in the root of your project and not in your week folder before running these commands. You can come out of your week folder with the command `cd ..`
