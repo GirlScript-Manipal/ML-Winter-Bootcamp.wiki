@@ -31,8 +31,8 @@ cd week1
 ```
 * Set up this repo on your computer and understand Git basics
 
-* Open Terminal and clone the repository using  `git clone https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp.git`
-* Move to this directory using `cd Girlscript-Dev-Bootcamp`
+* Open Terminal and clone the repository using  `git clone https://github.com/GirlScript-Manipal/ML-Winter-Bootcamp.git`
+* Move to this directory using `cd ML-Winter-Bootcamp`
 
 * Create a new branch with your name using the command `git checkout -b <branch-name>`, with branch name in format <first-name>"-"<last-name>. eg.- `git checkout -b <your-name-here>`
 
