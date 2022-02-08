@@ -8,9 +8,10 @@ These resources will enable you to grasp and understand the core concept behind 
 * Unsupervised Learning: When you do not have the training labels and have to find hidden patterns 
 * Reinforcement Learning
 
+[Different types of ML - Video Resource](https://www.youtube.com/watch?v=xtOg44r6dsE)
+
 ![Types of algorithms](https://github.com/GirlScript-Manipal/ML-Winter-Bootcamp/blob/main/Types.JPG)
 
-[Different types of ML - Video Resource](https://www.youtube.com/watch?v=xtOg44r6dsE)
 
 ## Topics and Courses : 
 This week will introduce you to two basic algorithms - Linear Regression and Logistic Regression.
