@@ -18,14 +18,23 @@ This week will introduce you to two basic algorithms - Linear Regression and Log
 You are recommended to complete week 1 to week 5 of this [Course ](https://www.coursera.org/learn/machine-learning)
 
 The following topics need to be covered : 
+
 ● Supervised Learning and Unsupervised Learning
+
 ● Linear Algebra
+
 ● Linear Regression(Cost Function, Batch Gradient Descent)
+
 ● Regression Analysis and Gradient Descent
+
 ● Multivariate Linear Regression
+
 ● Polynomial Regression
+
 ● Logistic Regression
+
 ● Regularization
+
 ● Basics of Neural Networks
 
 ## Additional Resources for Week 2 : 
@@ -38,19 +47,23 @@ The following topics need to be covered :
 [Logistic Regression Blog 2 ](https://www.analyticsvidhya.com/blog/2021/03/logistic-regression/)
 
 Understanding the concept of Overfitting, underfitting and regularization : 
+
 [Bias and Variance Blog ](https://www.analyticsvidhya.com/blog/2020/08/bias-and-variance-tradeoff-machine-learning/)
 
 [Settling on the best fit - Blog ](https://www.analyticsvidhya.com/blog/2020/02/underfitting-overfitting-best-fitting-machine-learning/)
 
-[https://towardsdatascience.com/regularization-machine-learning-891e9a62c58d](Introduction to regularization - video resource )
+[Introduction to Regularization - Video Resource](https://towardsdatascience.com/regularization-machine-learning-891e9a62c58d)
 
 [L1 and L2 Regularization ](https://www.analyticssteps.com/blogs/l2-and-l1-regularization-machine-learning?fbclid=IwAR1pkL-RKR0xkKkdXtC1Tjcqm7CRX-FTD64U-nwNZYm_qnP2HEhhUdx0wW8)
 
 
 Scikit Learn is a library which provides implementation for various machine learning algorithms. Some blog posts to get started are as follows:
+
 [Linear Regression with scikit Learn](https://inria.github.io/scikit-learn-mooc/python_scripts/linear_regression_in_sklearn.html)
 
 [Logistic Regression with scikit learn ](https://towardsdatascience.com/logistic-regression-using-python-sklearn-numpy-mnist-handwriting-recognition-matplotlib-a6b31e2b166a)
+
+
 ---------------------------------------------------------------------------------------
 
 ## Tasks for week 2: 
