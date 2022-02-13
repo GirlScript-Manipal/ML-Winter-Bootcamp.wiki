@@ -67,8 +67,7 @@ Scikit Learn is a library which provides implementation for various machine lear
 ---------------------------------------------------------------------------------------
 
 ## Tasks for week 2: 
-* Complete all the assignments and quizzes given within the course link shared and push them into your branch as week 2 folder. 
-* A short Quiz will be shared at the end of the week which will serve as the task for week 2. 
+* Complete the code for week 2 from scratch for both datasets given in the main branch. Insurance dataset - using linear regression ; Cancer Dataset - using logistic regression.
 
 
 
