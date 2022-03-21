@@ -4,7 +4,7 @@ Machine Learning is the study of computer algorithms that can learn and improve 
 These resources will enable you to grasp and understand the core concept behind the ML and set your base for it. 
 * [Introduction - What is ML? ](https://www.youtube.com/watch?v=f_uwKZIAeM0)
 * Machine Learning can further be classified into the following types: 
-* Supervised Learning : When you have the training labels 
+* Supervised Learning: When you have the training labels 
 * Unsupervised Learning: When you do not have the training labels and have to find hidden patterns 
 * Reinforcement Learning
 
@@ -37,7 +37,7 @@ The following topics need to be covered :
 
 ● Basics of Neural Networks
 
-## Additional Resources for Week 2 : 
+## Additional Resources for Week 2 & 3 : 
 [Blog Post on Linear Regression - Theory](https://towardsdatascience.com/everything-you-need-to-know-about-linear-regression-b791e8f4bd7a)
 
 [Basic implementation blog (from scratch) ](https://inria.github.io/scikit-learn-mooc/python_scripts/linear_regression_without_sklearn.html)
@@ -66,8 +66,8 @@ Scikit Learn is a library which provides implementation for various machine lear
 
 ---------------------------------------------------------------------------------------
 
-## Tasks for week 2: 
-* Complete the code for week 2 from scratch for both datasets given in the main branch. Insurance dataset - using linear regression ; Cancer Dataset - using logistic regression.
+## Tasks for week 2 & 3: 
+* Complete the code from scratch for both datasets given in the main branch. Insurance dataset - using linear regression ; Cancer Dataset - using logistic regression.
 
 
 
